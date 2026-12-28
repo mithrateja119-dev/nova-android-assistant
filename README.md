@@ -277,7 +277,7 @@ Final H5.1/H7 automated test result (`app/build/test-results/testDebugUnitTest/`
 | Multi-step YouTube search & playback with playback gating | `Cloud` (`Gemini`) | Physically verified (H2/H3.3) |
 | Online ASR + offline Moonshine fallback + `USAGE_MEDIA` TTS | Both | Physically verified & manually accepted |
 | Chrome launch, bare-domain HTTPS navigation, Google Search | Native intent (`0` LLM calls) | Physically verified (H4/H4.1) |
-| Camera launch & app-private photo capture | Native intent (`FileProvider`) | Partially verified (shutter tests C/D left manual in H4 notes) |
+| Native Android camera capture (`MediaStore` + `FileProvider`) | Native intent (`MediaStore` + `FileProvider`) | Manually verified: user confirmed all camera tests passed on tested Samsung `SM-E556B` (manual physical-device verification, not automated hardware test coverage) |
 | Read latest visible Phone Recents entry (direction-aware) | Native (`captureRawTree()`) | Physically verified (`dir=OUTGOING`, `0` LLM calls) & 3 manual checks accepted (H5.1) |
 | Keyboard `adjustResize`, status bar padding, dark-mode contrast | Debug UI | Physically verified (H3.2) |
 
@@ -371,7 +371,7 @@ Planned / deferred items (not yet implemented):
 - Refactoring `MainActivity.kt` and moving the complete Compose UI from `app/src/debug/` to `app/src/main/`.
 - Release build hardening (dedicated release keystore, ProGuard/R8 validation, semantic versioning).
 - Instrumented Android tests (`androidTest/`) and automated code coverage reporting.
-- Full physical verification of Groq, NVIDIA NIM, and xAI Grok providers (plus remaining manual Camera shutter checks).
+- Full physical verification of Groq, NVIDIA NIM, and xAI Grok providers.
 - Optional voice barge-in using hardware AEC (see [docs/CHUNK2_VOICE_BARGE_IN_AND_ROADMAP.md](docs/CHUNK2_VOICE_BARGE_IN_AND_ROADMAP.md)).
 - Persistent JSON session store (`AgentSessionStore`) with redacted action metadata.
 
@@ -385,4 +385,4 @@ Planned / deferred items (not yet implemented):
 - **Primary language:** Kotlin `2.4.21` (JDK `17`)
 - **Verified build variant:** `debug`
 - **Min / Target SDK:** `30` / `35`
-- **License:** [MIT License](LICENSE) for Nova-authored code (replace `[COPYRIGHT HOLDER]` with the maintainer's chosen identity before publishing). Third-party dependencies and the optional downloaded `Qwen3 0.6B` model artifact (Apache 2.0) retain their own licenses.
+- **License:** [MIT License](LICENSE) for Nova-authored code. Third-party dependencies and the optional downloaded `Qwen3 0.6B` model artifact (Apache 2.0) retain their own licenses.
