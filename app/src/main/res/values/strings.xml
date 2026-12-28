@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Nova</string>
+    <string name="accessibility_service_label">Nova Accessibility Service</string>
+    <string name="accessibility_service_description">Allows Nova to read on-screen text and perform explicit, user-authorized UI actions inside allowlisted apps.</string>
+</resources>

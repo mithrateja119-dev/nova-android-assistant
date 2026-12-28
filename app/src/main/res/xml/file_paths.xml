@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- Strictly restrict FileProvider exposure to app-private captured photos only. -->
+    <files-path
+        name="captured_photos"
+        path="photos/" />
+</paths>
